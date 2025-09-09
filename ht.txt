@@ -1,5 +1,1 @@
-<<<<<<< HEAD
-coflit from master
-=======
-conflict from new-feature
->>>>>>> new-feature
+coflit from master and new-feature combined
