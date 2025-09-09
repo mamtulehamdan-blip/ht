@@ -1,1 +1,5 @@
+<<<<<<< HEAD
 coflit from master
+=======
+conflict from new-feature
+>>>>>>> new-feature
